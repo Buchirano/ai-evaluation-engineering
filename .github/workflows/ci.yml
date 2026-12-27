@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-demo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: pip install -e .
+      - name: Unit tests
+        run: pip install pytest && pytest
+      - name: Demo evaluation run
+        run: python examples/run_demo.py
+      - name: Mutation check (hidden tests must catch every flawed variant)
+        run: python examples/run_mutation_check.py
+      - name: Claim checker (demo summary must be caught lying)
+        run: |
+          cd projects/trajectory-claim-checker
+          if python claim_checker.py truth.json summary.txt; then
+            echo "claim checker failed to catch known-wrong claims" && exit 1
+          fi
+      - name: Differential tester demo
+        run: python projects/differential-tester/difftest.py
+      - name: RAG eval demo
+        run: python projects/rag-eval-mini/rag_eval.py
+      - name: Repository benchmark pack
+        run: python projects/repo-benchmark-pack/run_pack.py
+      - name: Upload demo report
+        uses: actions/upload-artifact@v4
+        with:
+          name: demo-report
+          path: reports/
