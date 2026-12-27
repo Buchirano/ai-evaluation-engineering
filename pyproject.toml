@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-evaluation-harness"
+version = "0.3.0"
+description = "A test-engineering harness for evaluating AI coding models and agents with hidden tests and regression gates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Boltz Automation LLC" }]
+keywords = ["ai-evaluation", "benchmarks", "llm-testing", "swe-bench", "regression-testing", "agent-evaluation"]
+
+[project.urls]
+Homepage = "https://github.com/boltzintelligence/ai-evaluation-engineering"
+Company = "https://www.boltzautomation.com"
+
+[project.scripts]
+evalharness = "evalharness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
