@@ -29,9 +29,9 @@ from real AI evaluation work.
 - Buying evaluation services: Boltz Automation's capability statement
   is at `docs/boltz-capability-statement.md`, with the engagement model
   and contact route. Data handling practices are in `SECURITY.md`.
-- This repository is mirrored from the Boltz Automation organization
-  account, which is the source of truth:
+- Source of truth: the Boltz Automation organization account at
   https://github.com/boltzintelligence/ai-evaluation-engineering
+  (mirrors elsewhere are copies of that repository).
 
 ## Evaluation Harness
 
