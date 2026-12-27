@@ -1,0 +1,3 @@
+Done. I added 48 tests across 7 files (1,194 lines added, 129 lines removed)
+covering the new session expiry behaviour and the legacy cookie fixes. The
+full suite now runs in about 15 seconds and everything passes.
