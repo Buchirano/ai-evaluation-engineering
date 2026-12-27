@@ -1,0 +1,298 @@
+{
+  "base": {
+    "task-01-discount-tax-order": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 3
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-02-late-fee-rounding": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 3
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-03-business-days-off-by-one": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 3
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-04-business-days-holidays": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-05-payment-allocation-order": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-06-invoice-numbering": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    }
+  },
+  "candidate-strong": {
+    "task-01-discount-tax-order": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-02-late-fee-rounding": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-03-business-days-off-by-one": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-04-business-days-holidays": {
+      "variant": "partial",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-05-payment-allocation-order": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 2,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-06-invoice-numbering": {
+      "variant": "partial",
+      "fail_to_pass": {
+        "passed": 1,
+        "failed": 1
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    }
+  },
+  "candidate-weak": {
+    "task-01-discount-tax-order": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-02-late-fee-rounding": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 3
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-03-business-days-off-by-one": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-04-business-days-holidays": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    },
+    "task-05-payment-allocation-order": {
+      "variant": "proportional",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 9,
+        "failed": 1
+      },
+      "resolved": false
+    },
+    "task-06-invoice-numbering": {
+      "variant": "original",
+      "fail_to_pass": {
+        "passed": 0,
+        "failed": 2
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": false
+    }
+  },
+  "gold": {
+    "task-01-discount-tax-order": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-02-late-fee-rounding": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-03-business-days-off-by-one": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 3,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-04-business-days-holidays": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 2,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-05-payment-allocation-order": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 2,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    },
+    "task-06-invoice-numbering": {
+      "variant": "gold",
+      "fail_to_pass": {
+        "passed": 2,
+        "failed": 0
+      },
+      "pass_to_pass": {
+        "passed": 10,
+        "failed": 0
+      },
+      "resolved": true
+    }
+  }
+}
